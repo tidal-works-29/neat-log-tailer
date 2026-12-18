@@ -1,0 +1,12 @@
+# tidal-works-29 local ignores (fe9f1d)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+.mypy_cache/
+.ruff_cache/
